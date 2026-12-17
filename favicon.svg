@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PairPort">
+  <defs>
+    <linearGradient id="pairport-frame" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#pairport-frame)"/>
+  <rect x="30" y="30" width="452" height="452" rx="88" fill="#0f172a"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="22.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 190.5V256"/>
+    <path d="M171.8 256H340.2"/>
+    <path d="M171.8 256V321.5"/>
+    <path d="M340.2 256V321.5"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="256" cy="190.5" r="28.1"/>
+    <circle cx="171.8" cy="321.5" r="28.1"/>
+    <circle cx="340.2" cy="321.5" r="28.1"/>
+  </g>
+</svg>
